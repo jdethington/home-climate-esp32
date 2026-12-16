@@ -1,5 +1,7 @@
 # Home Climate Monitor (ESP32)
 
+> **Version 1, kept as-is.** This was my first home climate system: ESP32 sensor nodes posting over Wi-Fi to an ESP32 hub with a local dashboard and status LEDs. It worked, and it taught me what to rebuild. The current system, rewritten from scratch with ESP-NOW, a Raspberry Pi, database history, alerts, automated tests, and over-the-air updates, is [home-climate-v2](https://github.com/jdethington/home-climate-v2). The "Later upgrades" list at the bottom is what v2 became.
+
 Compare indoor and outdoor temperature & humidity, then get a clear recommendation on whether to open windows or doors for free cooling.
 
 Designed for a Phoenix / desert climate home, but the thresholds are fully tunable.
